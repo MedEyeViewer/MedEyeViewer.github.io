@@ -146,7 +146,7 @@
       <h1>Your phone is now a <span class="gold">DICOM workstation.</span></h1>
       <p class="lead">MedEye finds the ZIP studies sent to your phone and opens them in a fast, built-in viewer with MPR, 3D and measurements.</p>
       <p class="avail">Now available for Android and soon will be available for iOS.</p>
-      <p class="ver">Latest version v145</p>
+      <p class="ver">Latest version v146</p>
     </div>
 
     <div class="phone" aria-label="MedEye viewer showing a coronal CT study">
@@ -188,15 +188,16 @@
 
   <section class="download">
     <h2>Get the latest MedEye</h2>
-    <p>Version 145&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
-    <a class="dl-btn" href="MedEye-v145.apk" download>
+    <p>Version 146&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
+    <a class="dl-btn" href="MedEye-v146.apk" download>
       <img src="assets/android.png" alt="Android logo">
       <span>Download for Android</span>
     </a>
   </section>
 
   <section class="pricing">
-    <p class="p1">1-day free trial, then 500 EGP one-time activation.</p>
+    <p class="p1" id="price-line">1-day free trial, then 500 EGP one-time activation.</p>
+    <p class="p2" id="offer-line">Launch offer: 500 EGP until Dec 30, 2026. From Dec 31 the price is 1000 EGP.</p>
     <p class="p2">Activation is manual. Pay by NBE Phone Cash or InstaPay and your copy is activated.</p>
   </section>
 
@@ -212,5 +213,16 @@
   </footer>
 
 </div>
+<script>
+(function(){
+  // Tripoli time is UTC+2 year-round. Offer ends after 2026-12-30 23:59:59 +02:00 (= 2026-12-30 22:00:00 UTC).
+  var cutoff = Date.UTC(2026, 11, 30, 22, 0, 0);
+  if (Date.now() >= cutoff) {
+    document.getElementById('price-line').textContent = '1-day free trial, then 1000 EGP one-time activation.';
+    var offer = document.getElementById('offer-line');
+    if (offer) offer.style.display = 'none';
+  }
+})();
+</script>
 </body>
 </html>
