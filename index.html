@@ -105,6 +105,15 @@
   .pricing .p1{font-size:24px;font-weight:700;color:var(--gold)}
   .pricing .p2{margin-top:12px;font-size:19px;color:#b9c3d7}
 
+  /* privacy */
+  .privacy{
+    border:1px solid #d8d2b8;border-radius:18px;background:#fbf9f0;
+    padding:26px 30px;margin:-46px 0 80px;text-align:left;
+  }
+  .privacy h2{font-family:'Noto Serif',Georgia,serif;font-size:26px;margin-bottom:12px}
+  .privacy p{font-size:15.5px;line-height:1.7;color:#4a4530;margin:0 0 10px}
+  .privacy p:last-child{margin-bottom:0}
+
   footer{text-align:center;padding:0 0 46px;color:#96a0b9;font-size:18px}
   footer .demo-credit{font-size:13px;color:#6f7991;max-width:640px;margin:0 auto 14px;line-height:1.6;padding:0 16px}
   footer a{color:#96a0b9}
@@ -137,7 +146,7 @@
       <h1>Your phone is now a <span class="gold">DICOM workstation.</span></h1>
       <p class="lead">MedEye finds the ZIP studies sent to your phone and opens them in a fast, built-in viewer with MPR, 3D and measurements.</p>
       <p class="avail">Now available for Android and soon will be available for iOS.</p>
-      <p class="ver">Latest version v144</p>
+      <p class="ver">Latest version v145</p>
     </div>
 
     <div class="phone" aria-label="MedEye viewer showing a coronal CT study">
@@ -179,8 +188,8 @@
 
   <section class="download">
     <h2>Get the latest MedEye</h2>
-    <p>Version 144&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
-    <a class="dl-btn" href="MedEye-v144.apk" download>
+    <p>Version 145&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
+    <a class="dl-btn" href="MedEye-v145.apk" download>
       <img src="assets/android.png" alt="Android logo">
       <span>Download for Android</span>
     </a>
@@ -189,6 +198,12 @@
   <section class="pricing">
     <p class="p1">1-day free trial, then 500 EGP one-time activation.</p>
     <p class="p2">Activation is manual. Pay by NBE Phone Cash or InstaPay and your copy is activated.</p>
+  </section>
+
+  <section class="privacy">
+    <h2>Privacy</h2>
+    <p>MedEye uses the internet only to download the version file and the cancelled-codes list from this site, and to start the free trial as described below.</p>
+    <p>Free trial: the first time the app runs, it contacts a trial server (medeye-trial.medeye-viewer.workers.dev) once to start the 24-hour trial. It sends only a one-way hash (a fingerprint that cannot be reversed) of an app-specific device identifier, and the server stores that hash and the time it was first seen, so the trial cannot be started twice on the same phone. No name, phone number, email, location, file or patient data is sent. We do not store IP addresses; as with any web request, the hosting provider (Cloudflare) can see the IP address in transit.</p>
   </section>
 
   <footer>
