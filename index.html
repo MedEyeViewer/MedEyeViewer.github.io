@@ -73,6 +73,80 @@
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:left}
   .card{
     background:var(--navy2);border:2px solid #3c5078;border-radius:24px;padding:30px;
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedEye - Your phone is now a DICOM workstation</title>
+<meta name="description" content="MedEye finds the ZIP studies sent to your phone and opens them in a fast, built-in DICOM viewer with MPR, 3D and measurements.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#d4af37; --navy:#0a1630; --navy2:#12244c; --ink:#c8d0e2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Noto Sans',system-ui,sans-serif;
+    background:linear-gradient(180deg,#0a1630 0%,#060c1e 100%);
+    color:#fff; min-height:100vh;
+  }
+  a{color:var(--gold);text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+
+  /* nav */
+  nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand svg{width:46px;height:40px}
+  .brand span{font-size:28px;font-weight:700}
+  nav .contact{font-size:19px;font-weight:500;color:#fff}
+  nav .contact:hover{color:var(--gold)}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:56px 0 84px}
+  .hero h1{font-family:'Noto Serif',Georgia,serif;font-size:60px;line-height:1.18;font-weight:700}
+  .hero h1 .gold{color:var(--gold);display:block}
+  .hero p.lead{margin-top:26px;font-size:24px;line-height:1.55;color:#c8d0e2;max-width:620px}
+  .hero p.avail{margin-top:22px;font-size:23px;font-weight:500;color:var(--gold);max-width:600px;line-height:1.5}
+  .hero p.ver{margin-top:26px;font-size:18px;color:#96a0b9}
+
+  /* phone */
+  .phone{
+    width:340px;margin:0 auto;background:#08080c;border:3px solid #5a5a64;
+    border-radius:56px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.55);
+  }
+  .screen{background:#0c101c;border-radius:46px;overflow:hidden;padding:14px 10px 18px}
+  .notch{width:88px;height:10px;background:#1e1e24;border-radius:5px;margin:0 auto 10px}
+  .tabs{text-align:center;color:var(--gold);font-weight:700;font-size:19px;letter-spacing:2px;margin-bottom:10px}
+  .viewer{position:relative;background:#000}
+  .viewer img{width:100%;display:block}
+  .viewer .tag{position:absolute;right:8px;bottom:6px;font-size:13px;color:#c8c8c8}
+  .slider{margin:14px 6px 4px}
+  .track{position:relative;height:4px;background:#465064;border-radius:2px}
+  .fill{position:absolute;left:0;top:0;height:4px;width:55%;background:var(--gold);border-radius:2px}
+  .knob{position:absolute;left:55%;top:50%;width:16px;height:16px;background:var(--gold);border-radius:50%;transform:translate(-50%,-50%)}
+  .slider .labels{display:flex;justify-content:space-between;font-size:12px;color:#aab4c8;margin-top:10px}
+  .thumbs{display:flex;gap:8px;margin:12px 6px 0}
+  .thumbs .t{flex:1;aspect-ratio:4/5;background:#000;border:1px solid #465064;overflow:hidden}
+  .thumbs .t.sel{border:2px solid var(--gold)}
+  .thumbs img{width:100%;height:100%;object-fit:cover}
+  .t1 img{object-position:50% 0}.t2 img{object-position:20% 30%}
+  .t3 img{object-position:80% 40%}.t4 img{object-position:50% 80%}
+  .tools{display:flex;gap:6px;margin:16px 3px 0}
+  .tools button{
+    flex:1;border:0;border-radius:8px;padding:9px 0;color:#fff;font-size:12.5px;font-weight:500;
+    font-family:inherit;cursor:default;
+  }
+  .b1{background:#783c28}.b2{background:#285a78}.b3{background:#3c6e46}.b4{background:#785a1e}.b5{background:#643264}
+
+  /* features */
+  .features{padding:40px 0 70px;text-align:center}
+  .features h2{font-family:'Noto Serif',Georgia,serif;font-size:42px;margin-bottom:54px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:left}
+  .card{
+    background:var(--navy2);border:2px solid #3c5078;border-radius:24px;padding:30px;
   }
   .num{
     width:50px;height:50px;border-radius:50%;background:var(--gold);color:var(--navy);
@@ -146,7 +220,7 @@
       <h1>Your phone is now a <span class="gold">DICOM workstation.</span></h1>
       <p class="lead">MedEye finds the ZIP studies sent to your phone and opens them in a fast, built-in viewer with MPR, 3D and measurements.</p>
       <p class="avail">Now available for Android and soon will be available for iOS.</p>
-      <p class="ver">Latest version v1.6.5</p>
+      <p class="ver">Latest version v1.6.11</p>
     </div>
 
     <div class="phone" aria-label="MedEye viewer showing a coronal CT study">
@@ -188,8 +262,8 @@
 
   <section class="download">
     <h2>Get the latest MedEye</h2>
-    <p>Version 1.6.5&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
-    <a class="dl-btn" href="MedEye-v1.6.5.apk" download>
+    <p>Version 1.6.11&nbsp;&nbsp;|&nbsp;&nbsp;Android&nbsp;&nbsp;|&nbsp;&nbsp;Installs over the previous version</p>
+    <a class="dl-btn" href="MedEye-v1.6.11.apk" download>
       <img src="assets/android.png" alt="Android logo">
       <span>Download for Android</span>
     </a>
