@@ -1,7 +1,7 @@
 {
-  "versionCode": 267,
-  "versionName": "1.7.41",
-  "notes": "In-app inbox: the cases sent to you open inside the app, no link and no browser.",
-  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.41/5-MedEye-v1.7.41-r267.apk",
-  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.41/5-MedEye-v1.7.41-r267.apk"
+  "versionCode": 268,
+  "versionName": "1.7.42",
+  "notes": "Case download fix: cases sent to you open again in the inbox.",
+  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.42/1-MedEye-v1.7.42-r268.apk",
+  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.42/1-MedEye-v1.7.42-r268.apk"
 }
