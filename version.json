@@ -1,7 +1,7 @@
 {
-  "versionCode": 268,
-  "versionName": "1.7.42",
-  "notes": "Case download fix: cases sent to you open again in the inbox.",
-  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.42/1-MedEye-v1.7.42-r268.apk",
-  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.42/1-MedEye-v1.7.42-r268.apk"
+  "versionCode": 270,
+  "versionName": "1.7.44",
+  "notes": "Phone-to-web account linking and case download improvements.",
+  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.44/1-MedEye-v1.7.44-r270.apk",
+  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.44/1-MedEye-v1.7.44-r270.apk"
 }
