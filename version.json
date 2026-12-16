@@ -1,7 +1,7 @@
 {
-  "versionCode": 276,
-  "versionName": "1.7.50",
-  "notes": "MedEye 1.7.50.",
-  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.50/2-MedEye-v1.7.50-r276.apk",
-  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.50/2-MedEye-v1.7.50-r276.apk"
+  "versionCode": 284,
+  "versionName": "1.7.58",
+  "notes": "فصل قيم b-value في سلسلة DWI واختيار b0 وقيمة أخرى لحساب خريطة ADC، مع عرض قيمة b على كل صورة ودعم القراءة من Philips وSiemens وGE وCanon وUnited Imaging وغيرها. إصلاح تصدير السلسلة المفصولة.",
+  "url": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.58/2-MedEye-v1.7.58-r284.apk",
+  "apk": "https://github.com/MedEyeViewer/MedEyeViewer.github.io/releases/download/v1.7.58/2-MedEye-v1.7.58-r284.apk"
 }
